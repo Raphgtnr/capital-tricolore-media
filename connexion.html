@@ -1,0 +1,6 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connexion</title>
+<style>body{font:17px/1.6 -apple-system,Helvetica,sans-serif;max-width:680px;margin:48px auto;padding:0 20px;color:#14213D;background:#F4EFE6}
+code{display:block;word-break:break-all;background:#fff;padding:14px;border-radius:10px;font-size:15px;margin:14px 0}button{font:inherit;padding:10px 18px;border-radius:10px;border:0;background:#14213D;color:#fff;cursor:pointer}</style></head>
+<body><h1>Connexion TikTok</h1><p id="msg">Copie ce code et colle-le dans le Terminal :</p><code id="code">…</code><button onclick="navigator.clipboard.writeText(document.getElementById('code').textContent);this.textContent='Copié ✓'">Copier le code</button>
+<script>const q=new URLSearchParams(location.search);const c=q.get('code');if(c){document.getElementById('code').textContent=c}else{document.getElementById('msg').textContent='Aucun code reçu : '+(q.get('error_description')||q.get('error')||'relance la connexion.');document.getElementById('code').style.display='none'}</script>
+<p>Ce code n'est valable que quelques minutes et n'est pas enregistré sur cette page.</p></body></html>
